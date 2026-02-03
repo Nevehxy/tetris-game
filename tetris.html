@@ -208,6 +208,7 @@
 
             <button class="btn" id="startBtn">开始游戏</button>
             <button class="btn" id="pauseBtn" style="display: none;">暂停</button>
+            <button class="btn" id="resetBtn" style="display: none;">重新开始</button>
 
             <div class="controls">
                 <h4>操作说明</h4>
@@ -497,6 +498,7 @@
 
             document.getElementById('startBtn').style.display = 'none';
             document.getElementById('pauseBtn').style.display = 'block';
+            document.getElementById('resetBtn').style.display = 'block';
             document.getElementById('gameOver').classList.remove('show');
         }
 
@@ -553,6 +555,7 @@
         // 按钮事件
         document.getElementById('startBtn').addEventListener('click', startGame);
         document.getElementById('pauseBtn').addEventListener('click', togglePause);
+        document.getElementById('resetBtn').addEventListener('click', startGame);
         document.getElementById('restartBtn').addEventListener('click', startGame);
 
         // 初始化
